@@ -33,7 +33,7 @@
   "news": [
     {
       "date": "2026.12",
-      "text": "进入第五届 CCF 区块链技术与创新比赛决赛（全国 24 支队伍）。"
+      "text": "CCF第五届大学生区块链技术与创新应用竞赛全国二等奖（全国第八名）"
     },
     {
       "date": "2026.09",
@@ -49,6 +49,16 @@
     }
   ],
   "publications": [
+    {
+      "title": "CoDRM: Residual-Guided Sampling and Conformal Assessment for Wi-Fi Radio Map Construction and Maintenance",
+      "authors": "Yiming Dou, Haowen Zhang, Xiaoxuan Guo, Xiaoqiang Zhu*, Yuan Liu*, Xiaoping Che, Dalin Zhang",
+      "venue": "IEEE Transactions on Mobile Computing (IEEE TMC)",
+      "year": "2026",
+      "status": "review",
+      "url": "",
+      "note": "面向室内定位，CoDRM 利用重建残差选择 Wi-Fi 信道测量点，通过保形预测评估无线电地图的可靠性，并在环境变化后只更新受影响的区域。",
+      "visibility": "public"
+    },
     {
       "title": "CreChain实现IIoT高效安全交易：一种基于信用机制的分布式账本模型",
       "authors": "张皓文, 朱晓强*, 张焘, 王楠, 刘吉强等",
@@ -67,16 +77,6 @@
       "status": "published",
       "url": "",
       "note": "优秀论文",
-      "visibility": "public"
-    },
-    {
-      "title": "Are Project Claims Really Enforced? Checking Documentation-Code Consistency in Smart Contracts",
-      "authors": "B. Wang, Z. Jiang, H. Zhang, W. Wang* et al.",
-      "venue": "IEEE TDSC",
-      "year": "2026",
-      "status": "review",
-      "url": "",
-      "note": "在审",
       "visibility": "public"
     },
     {
@@ -175,7 +175,28 @@
       "number": ""
     }
   ],
-  "awards": [],
+  "awards": [
+    {
+      "date": "2026",
+      "title": "CCF第五届大学生区块链技术与创新应用竞赛全国二等奖（全国第八名）"
+    },
+    {
+      "date": "2025",
+      "title": "信息网络安全期刊优秀论文奖"
+    },
+    {
+      "date": "2019",
+      "title": "全国大学生数学建模竞赛山西赛区优秀奖"
+    },
+    {
+      "date": "2019",
+      "title": "太原理工大学软件学院 2018–2019 学年学业优秀荣誉奖"
+    },
+    {
+      "date": "2018",
+      "title": "太原理工大学软件学院 2017–2018 学年学业优秀荣誉奖"
+    }
+  ],
   "services": [
     {
       "date": "2026",
