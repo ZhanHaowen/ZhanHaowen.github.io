@@ -50,6 +50,16 @@
   ],
   "publications": [
     {
+      "title": "P-AFL: A Multi-Pool GAN and Pipelined Consensus Framework for Robust and Secure Aggregation",
+      "authors": "Haowen Zhang, Y. Lin, X. Zhu*, et al.",
+      "venue": "IEEE Transactions on Artificial Intelligence (IEEE TAI)",
+      "year": "",
+      "status": "major_revision",
+      "url": "",
+      "note": "第一作者",
+      "visibility": "public"
+    },
+    {
       "title": "CoDRM: Residual-Guided Sampling and Conformal Assessment for Wi-Fi Radio Map Construction and Maintenance",
       "authors": "Yiming Dou, Haowen Zhang, Xiaoxuan Guo, Xiaoqiang Zhu*, Yuan Liu*, Xiaoping Che, Dalin Zhang",
       "venue": "IEEE Transactions on Mobile Computing (IEEE TMC)",
